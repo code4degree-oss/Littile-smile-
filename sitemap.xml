@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://littile-smile.vercel.app/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/meadow.webp</image:loc>
+      <image:title>Little Smiles Children's Dental Care in Bhosari, Pune</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/first-visit.webp</image:loc>
+      <image:title>First Dental Visit with Dr. Pranjali Kate</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/cartoon-club.webp</image:loc>
+      <image:title>Kids' Corner Smile Detective Activity</image:title>
+    </image:image>
+  </url>
+</urlset>

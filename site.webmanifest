@@ -1,0 +1,21 @@
+{
+  "name": "Little Smiles — Children’s Dental Care",
+  "short_name": "Little Smiles",
+  "description": "Gentle dental care for growing smiles with Dr. Pranjali Kate in Indrayani Nagar, Bhosari, Pune.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffcf4",
+  "theme_color": "#fffcf4",
+  "icons": [
+    {
+      "src": "assets/little-smiles-wordmark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/little-smiles-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
