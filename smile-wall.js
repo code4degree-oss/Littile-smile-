@@ -1,28 +1,34 @@
 // Replace each image and its description here. Omit illustration for clinic photos.
 const wallPhotos = [
   {
-    "src": "assets/smile-wall/frame-1.webp",
-    "caption": "My toothbrush grin",
-    "alt": "A girl in a yellow striped shirt smiles with her toothbrush.",
-    "illustration": true
+    "src": "assets/clinic/kids-reception.webp",
+    "caption": "Where you check in",
+    "alt": "The reception desk beneath the Little Smiles sign"
   },
   {
-    "src": "assets/smile-wall/frame-2.webp",
-    "caption": "A gold star",
-    "alt": "A laughing boy in teal dungarees holds a star sticker.",
-    "illustration": true
+    "src": "assets/clinic/kids-mural.webp",
+    "caption": "Our forest mural",
+    "alt": "The painted forest and pink tree at the entrance to Little Smiles"
   },
   {
-    "src": "assets/smile-wall/frame-3.webp",
-    "caption": "My bunny and me",
-    "alt": "A child in round blue glasses hugs a white toy rabbit.",
-    "illustration": true
+    "src": "assets/clinic/kids-chair.webp",
+    "caption": "Your dental chair",
+    "alt": "A bright green dental chair against an ocean mural at Little Smiles"
   },
   {
-    "src": "assets/smile-wall/frame-4.webp",
-    "caption": "Mirror, mirror",
-    "alt": "A smiling boy in a coral shirt holds up a hand mirror.",
-    "illustration": true
+    "src": "assets/clinic/kirtiraj-little-smiles.jpg",
+    "caption": "Dr. Kirtiraj at Little Smiles",
+    "alt": "Dr. Kirtiraj Kate standing beside the colourful dental chair in the children’s wing"
+  },
+  {
+    "src": "assets/clinic/space-room.webp",
+    "caption": "The space room",
+    "alt": "A dental chair beneath the space-themed ceiling at Little Smiles"
+  },
+  {
+    "src": "assets/clinic/team.webp",
+    "caption": "Meet the clinic team",
+    "alt": "The full dental team together at Dr. Kate’s Dental Care and Implant Centre"
   }
 ];
 const wallSection = document.getElementById('smile-wall');

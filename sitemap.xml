@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://littile-smile.vercel.app/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -11,8 +11,32 @@
       <image:title>Little Smiles Children's Dental Care in Bhosari, Pune</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://littile-smile.vercel.app/assets/first-visit.webp</image:loc>
-      <image:title>First Dental Visit with Dr. Pranjali Kate</image:title>
+      <image:loc>https://littile-smile.vercel.app/assets/clinic/pranjali-chair.webp</image:loc>
+      <image:title>Dr. Pranjali Kate beside the colourful dental chair at Little Smiles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/clinic/kids-reception.webp</image:loc>
+      <image:title>Little Smiles reception desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/clinic/kids-mural.webp</image:loc>
+      <image:title>Forest mural at the entrance to Little Smiles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/clinic/kids-chair.webp</image:loc>
+      <image:title>Bright green children's dental chair at Little Smiles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/clinic/kirtiraj-little-smiles.jpg</image:loc>
+      <image:title>Dr. Kirtiraj Kate at Little Smiles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/clinic/space-room.webp</image:loc>
+      <image:title>The space-themed dental room at Little Smiles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littile-smile.vercel.app/assets/clinic/team.webp</image:loc>
+      <image:title>Dr. Kate's Dental Care and Implant Centre clinic team</image:title>
     </image:image>
     <image:image>
       <image:loc>https://littile-smile.vercel.app/assets/cartoon-club.webp</image:loc>

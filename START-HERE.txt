@@ -7,4 +7,4 @@ py -m http.server 8000 --bind 127.0.0.1
 Then open http://127.0.0.1:8000/ in your browser.
 Press Ctrl+C in the terminal to stop it.
 
-Smile Wall images are in assets/smile-wall/. Update their captions, descriptions, and illustration flags in smile-wall.js when replacing them.
+Smile Wall images are in assets/clinic/. Update their captions and descriptions in smile-wall.js when replacing them.
